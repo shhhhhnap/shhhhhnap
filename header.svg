@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">SHHHHHNAP — chromatic glass header</title>
+  <desc id="desc">Dark glass-inspired banner with animated cyan and pink chromatic light.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070c"/>
+      <stop offset=".52" stop-color="#111522"/>
+      <stop offset="1" stop-color="#080910"/>
+    </linearGradient>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#83e8ff"/>
+      <stop offset=".34" stop-color="#a9b8ff"/>
+      <stop offset=".68" stop-color="#d5a5ff"/>
+      <stop offset="1" stop-color="#ff9bd5"/>
+      <animate attributeName="x1" values="-1 0;1 0;-1 0" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0 0;2 0;0 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".16"/>
+      <stop offset=".48" stop-color="#a9caff" stop-opacity=".035"/>
+      <stop offset="1" stop-color="#ff9bd5" stop-opacity=".13"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="glow" x="-30%" y="-50%" width="160%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="round"><rect x="1" y="1" width="1198" height="358" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <ellipse cx="230" cy="80" rx="280" ry="115" fill="#67dfff" opacity=".14" filter="url(#blur)">
+      <animate attributeName="cx" values="230;360;230" dur="11s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="970" cy="280" rx="300" ry="130" fill="#ff83ce" opacity=".13" filter="url(#blur)">
+      <animate attributeName="cx" values="970;830;970" dur="13s" repeatCount="indefinite"/>
+    </ellipse>
+    <path d="M-40 275 C190 90 340 430 600 210 S1010 40 1250 180" fill="none" stroke="url(#spectrum)" stroke-width="1.5" opacity=".55"/>
+    <path d="M-30 295 C200 110 350 450 610 230 S1020 60 1240 200" fill="none" stroke="#fff" stroke-opacity=".13" stroke-width="1"/>
+    <rect x="32" y="28" width="1136" height="304" rx="22" fill="url(#glass)" stroke="#d7e5ff" stroke-opacity=".20"/>
+    <rect x="34" y="30" width="1132" height="300" rx="20" fill="none" stroke="url(#spectrum)" stroke-opacity=".55"/>
+    <path d="M72 68 H330" stroke="#fff" stroke-opacity=".28"/>
+    <circle cx="74" cy="68" r="3" fill="#8deaff"/>
+    <circle cx="88" cy="68" r="3" fill="#c6b5ff"/>
+    <circle cx="102" cy="68" r="3" fill="#ff9bd5"/>
+    <text x="600" y="174" text-anchor="middle" font-family="Space Grotesk, Inter, Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="9" fill="#78e5ff" opacity=".72" filter="url(#glow)">SHHHHHNAP</text>
+    <text x="594" y="174" text-anchor="middle" font-family="Space Grotesk, Inter, Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="9" fill="#ff9bd5" opacity=".65">SHHHHHNAP</text>
+    <text x="597" y="174" text-anchor="middle" font-family="Space Grotesk, Inter, Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="9" fill="#f7f8ff">SHHHHHNAP</text>
+    <text x="600" y="220" text-anchor="middle" font-family="Space Mono, Consolas, monospace" font-size="14" letter-spacing="5" fill="#c7cce0">BACKEND ENGINEERING  /  SYSTEMS  /  AI</text>
+    <text x="600" y="285" text-anchor="middle" font-family="Space Mono, Consolas, monospace" font-size="10" letter-spacing="3" fill="#8d94aa">ROOT.ACCESS  ·  BUILD WITH INTENT</text>
+    <path d="M1040 54 L1128 54 L1128 142" fill="none" stroke="#fff" stroke-opacity=".18"/>
+    <path d="M72 306 L160 306 L160 218" fill="none" stroke="#fff" stroke-opacity=".18"/>
+    <rect x="1" y="1" width="1198" height="358" rx="26" fill="none" stroke="#dce8ff" stroke-opacity=".28"/>
+  </g>
+</svg>
